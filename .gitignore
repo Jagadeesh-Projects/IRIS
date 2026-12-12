@@ -1,31 +1,71 @@
-# Virtual environment
-.venv/
-venv/
-env/
 
-# Environment variables / secrets
-.env
-.env.*
+# ==========================================
+# IRIS - Personal Desktop AI Assistant
+# ==========================================
 
 # Python cache
 __pycache__/
 *.py[cod]
+*.pyd
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
 
 # Logs
+logs/
 *.log
-data/logs/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Local application data
+data/
+
+# Downloaded AI models (root-level only)
+ /models/
+*.gguf
+*.safetensors
+*.onnx
+
+# ChromaDB and vector stores
+chroma/
+chroma_db/
+vector_store/
+
+# Build and distribution
+build/
+dist/
+*.whl
 
 # IDE
 .vscode/
 .idea/
+*.code-workspace
 
-# OS files
+# Operating system
 .DS_Store
 Thumbs.db
+desktop.ini
 
 # Temporary files
 *.tmp
 *.temp
+*.bak
 
-# Database
-data/iris.db
+# Test and coverage artifacts
+.coverage
+htmlcov/
